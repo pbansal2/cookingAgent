@@ -1,0 +1,2 @@
+"""FridgeForge package."""
+
